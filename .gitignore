@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (downloaded by the notebook)
+sherlock.txt
+
+# macOS
+.DS_Store
